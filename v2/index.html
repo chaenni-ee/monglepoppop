@@ -178,7 +178,7 @@ tr.mine td { background: rgba(95,227,176,.08); }
 </style>
 
 <div class="bar">
-  <div class="logo"><a class="home" id="homeLink" href="../" hidden>← 버전 선택</a><b>몽글</b> <i>Pop Pop!</i><small>v2.0 영단어</small></div>
+  <div class="logo"><b>몽글</b> <i>Pop Pop!</i><small>v2.0 영단어</small></div>
   <div class="tools">
     <button id="infoBtn" type="button" aria-pressed="false" aria-controls="info">설명</button>
     <button id="rankBtn" type="button" aria-pressed="false" aria-controls="info">랭킹</button>
@@ -707,7 +707,6 @@ holdButton(document.getElementById('btnJump'), 'jump');
 holdButton(document.getElementById('btnFire'), 'fire');
 document.addEventListener('touchmove', e => { if (e.target.closest && e.target.closest('.touch, #game')) e.preventDefault(); }, { passive: false });
 
-if (/\.github\.io$/.test(location.hostname)) document.getElementById('homeLink').hidden = false;
 const modesEl = document.getElementById('modes');
 document.getElementById('start1').addEventListener('click', () => { ensureAudio(); startGame(1); cv.focus(); });
 document.getElementById('start2').addEventListener('click', () => { ensureAudio(); startGame(2); cv.focus(); });
